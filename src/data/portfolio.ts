@@ -630,7 +630,8 @@ export const PUBLICATIONS = [
     badge: 'Scopus-indexed IEEE Conference Paper',
     title:
       'Facial Recognition Based Automated Access Control System',
-    venue: 'International Conference on Data Science and Technology (IEEE ICDT 2025)',
+    venue: 'International Conference on Disruptive Technologies (IEEE ICDT 2025)',
+    url: 'https://ieeexplore.ieee.org/document/10986602',
     year: '2025',
     note: 'Presents the ESP32-CAM and OpenCV IoT access-control architecture, optimization of image processing and feature extraction (~10–12% latency reduction), and deployment feasibility evaluation.',
   },
@@ -640,7 +641,7 @@ export const PUBLICATIONS = [
     badge: 'Peer Review in Progress',
     title:
       'AI-Based Fault Diagnosis in Solar Agricultural Pumps through Digital Twin',
-    venue: 'Journal of Reliable Intelligent Environments (manuscript under review)',
+    venue: 'Journal of Reliable Intelligent Environments (Manuscript under review)',
     year: '2026',
     note: 'Investigates physics-informed feature engineering on 1 Hz digital-twin pump telemetry, improving Linear SVM macro-F1 from 0.825 to 0.882 and reducing rapid-cloud exact-event false alarms from 52.4% to 5.4%.',
   },

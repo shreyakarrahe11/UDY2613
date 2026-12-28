@@ -1,4 +1,5 @@
 import {motion} from 'framer-motion';
+import {ExternalLink} from 'lucide-react';
 import {PUBLICATIONS} from '../data/portfolio';
 import {EASE_OUT} from './Reveal';
 import {SectionHeader} from './SectionHeader';
@@ -50,9 +51,24 @@ export function ResearchSection() {
                   {pub.title}
                 </h3>
 
-                <p className="mt-1.5 text-sm font-medium text-[#EAB839]">
-                  {pub.venue}
-                </p>
+                {'url' in pub && pub.url ? (
+                  <a
+                    href={pub.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1.5 inline-flex items-center gap-1.5 text-sm font-medium text-[#EAB839] underline decoration-[#EAB839]/50 underline-offset-4 transition-colors hover:text-[#F4D06F] hover:decoration-[#F4D06F]"
+                  >
+                    <span>{pub.venue}</span>
+                    <ExternalLink
+                      className="h-3.5 w-3.5 shrink-0"
+                      aria-hidden="true"
+                    />
+                  </a>
+                ) : (
+                  <p className="mt-1.5 text-sm font-medium text-[#EAB839]">
+                    {pub.venue}
+                  </p>
+                )}
 
                 <p className="mt-3 max-w-3xl text-sm leading-relaxed text-[#B0BDB6]">
                   {pub.note}
